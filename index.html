@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>MedCare Hospital</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== Navbar ===== -->
+<nav>
+    <h2>MedCare</h2>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    <ul id="menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- ===== Hero Section ===== -->
+<section class="hero" id="home">
+    <div>
+        <h1>Hospital Management System</h1>
+        <p>Efficient • Reliable • Advanced Healthcare Solutions</p>
+        <a href="#contact" class="btn">Get Started</a>
+    </div>
+</section>
+
+<!-- ===== Services ===== -->
+<section class="services" id="services">
+    <h2>Our Services</h2>
+    <div class="service-container">
+        <div class="card">
+            <h3>Patient Management</h3>
+            <p>Manage patient records and appointments seamlessly.</p>
+        </div>
+        <div class="card">
+            <h3>Doctor Scheduling</h3>
+            <p>Organize doctor availability and duty schedules easily.</p>
+        </div>
+        <div class="card">
+            <h3>Billing System</h3>
+            <p>Accurate billing and payment management solutions.</p>
+        </div>
+    </div>
+</section>
+
+<!-- ===== About ===== -->
+<section class="about" id="about">
+    <h2>About Us</h2>
+    <p>MedCare Hospital Management System helps healthcare institutions streamline operations and improve patient care.</p>
+</section>
+
+<!-- ===== Contact ===== -->
+<section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <form id="contactForm">
+        <input type="text" id="name" placeholder="Your Name">
+        <input type="email" id="email" placeholder="Your Email">
+        <textarea id="message" rows="4" placeholder="Your Message"></textarea>
+        <button type="submit">Submit</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 MedCare Hospital | All Rights Reserved</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
